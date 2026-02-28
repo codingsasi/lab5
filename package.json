@@ -1,0 +1,18 @@
+{
+  "name": "lab5",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Abhai Sasidharan",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "sass-build": "sass scss:css --no-source-map --style=compressed",
+    "sass-watch": "sass scss:css --no-source-map --style=compressed --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "sass": "^1.97.3"
+  }
+}
